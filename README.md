@@ -1,0 +1,1 @@
+# scala-litter-box
