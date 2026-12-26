@@ -39,7 +39,7 @@ object Expressions {
    */
   // 1
   val someValue = {
-    2 > 3
+    2 < 3
   }
 
   // 2
@@ -50,11 +50,12 @@ object Expressions {
 
   // 3
   val yetAnotherValue = println("Scala")
+  val theUnit: Unit = ()
 
   def main(args: Array[String]): Unit = {
     println(someValue) // true
-    println(someOtherValue)
-    println(yetAnotherValue)
+    println(someOtherValue) // 42
+    println(yetAnotherValue) // Scala, ()
 
     println(meaningOfLife)
     println(anIfExpression)
