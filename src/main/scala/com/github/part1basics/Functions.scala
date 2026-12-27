@@ -85,7 +85,7 @@ object Functions {
 
   def main(args: Array[String]): Unit = {
     println(scalax3)
-    println(greetingFunction("Stephen", 40))
+    println(greetingFunction("Inigo Montoya", 42))
     println(factorial(15))
     println(fibonacci(5))
     println(isPrime(9))
